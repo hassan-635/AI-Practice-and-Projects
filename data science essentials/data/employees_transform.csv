@@ -1,0 +1,13 @@
+emp_id,name,department,salary_str,join_date,notes_extra
+E01,Ali Raza,IT,"85,000",2024-01-15,Remote
+E02,Sara Khan,HR,92000,2024/02/10,
+E03,Usman Tariq,Finance,"115,000",15-03-2024,Hybrid
+E04,Ayesha Malik,IT,"78,500",2024-04-01,
+E05,Bilal Ahmed,Sales,64000,2024-05-20,On-site
+E06,Fatima Noor,Marketing,"135,000",2024-06-12,
+E07,Hamza Siddiqui,IT,"98,000",2024-07-05,
+E08,Zainab Javed,Finance,"142,000",2024-08-18,Hybrid
+E09,Hassan Mahmood,Sales,,2024-09-01,
+E10,Hina Yousaf,HR,"71,500",2024-10-22,
+E11,Omar Farooq,IT,"128,000",2024-11-11,
+E12,Mahnoor Sheikh,Finance,"88,000",2024-12-03,Remote
